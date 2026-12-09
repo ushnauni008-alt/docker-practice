@@ -79,7 +79,7 @@
         }
 
 
-        /* Transparent button over artwork */
+        /* Transparent button over RSVP area */
 
         .rsvp-hotspot {
             position: absolute;
@@ -99,6 +99,8 @@
             z-index: 20;
         }
 
+
+        /* Transparent button over music icon */
 
         .music-hotspot {
             position: absolute;
@@ -122,77 +124,6 @@
 
 
         /* ==============================
-           MOBILE READABLE EVENT INFO
-        ============================== */
-
-        .mobile-event-info {
-            display: none;
-
-            max-width: 900px;
-
-            margin: 20px auto;
-
-            padding: 24px 18px;
-
-            text-align: center;
-
-            background: white;
-
-            border-radius: 20px;
-
-            box-shadow:
-                0 15px 35px
-                rgba(0,0,0,0.25);
-        }
-
-        .mobile-event-info h2 {
-            margin: 0 0 18px;
-
-            font-size: 28px;
-
-            color: #792895;
-        }
-
-        .mobile-event-info p {
-            margin: 8px 0;
-
-            font-size: 19px;
-
-            line-height: 1.5;
-
-            color: #4d3b53;
-        }
-
-        .mobile-rsvp-button {
-            width: 100%;
-
-            margin-top: 22px;
-
-            padding: 17px 15px;
-
-            border: none;
-
-            border-radius: 14px;
-
-            background:
-                linear-gradient(
-                    90deg,
-                    #f52691,
-                    #8842e4,
-                    #008ef5
-                );
-
-            color: white;
-
-            font-size: 20px;
-
-            font-weight: 800;
-
-            cursor: pointer;
-        }
-
-
-        /* ==============================
            RESIDENT RSVP LIST
         ============================== */
 
@@ -201,8 +132,12 @@
 
             margin: 35px auto;
 
-            padding: 0 18px 50px;
+            padding:
+                0
+                18px
+                50px;
         }
+
 
         .resident-card {
             background: white;
@@ -215,6 +150,7 @@
                 0 20px 50px
                 rgba(0,0,0,0.30);
         }
+
 
         .resident-card h2 {
             margin:
@@ -229,6 +165,7 @@
             color: #762987;
         }
 
+
         .resident-description {
             text-align: center;
 
@@ -237,6 +174,8 @@
             font-size: 16px;
 
             margin-bottom: 25px;
+
+            line-height: 1.5;
         }
 
 
@@ -256,6 +195,7 @@
             margin-bottom: 25px;
         }
 
+
         .resident-summary-box {
             padding: 18px 12px;
 
@@ -270,6 +210,7 @@
                 #e4d3ee;
         }
 
+
         .resident-summary-value {
             display: block;
 
@@ -279,6 +220,7 @@
 
             color: #782a90;
         }
+
 
         .resident-summary-label {
             display: block;
@@ -297,7 +239,10 @@
             width: 100%;
 
             overflow-x: auto;
+
+            -webkit-overflow-scrolling: touch;
         }
+
 
         .resident-table {
             width: 100%;
@@ -306,6 +251,7 @@
 
             min-width: 800px;
         }
+
 
         .resident-table th {
             padding: 13px;
@@ -319,6 +265,7 @@
             font-size: 15px;
         }
 
+
         .resident-table td {
             padding: 13px;
 
@@ -328,9 +275,11 @@
             font-size: 15px;
         }
 
+
         .resident-table tr:hover td {
             background: #fcf9ff;
         }
+
 
         .status-yes {
             color: #16753d;
@@ -338,11 +287,13 @@
             font-weight: 700;
         }
 
+
         .status-no {
             color: #b42318;
 
             font-weight: 700;
         }
+
 
         .resident-loading {
             padding: 30px;
@@ -353,6 +304,7 @@
 
             color: #777;
         }
+
 
         .resident-error {
             display: none;
@@ -402,6 +354,7 @@
             pointer-events: none;
         }
 
+
         .music-status.show {
             opacity: 1;
         }
@@ -432,6 +385,7 @@
             backdrop-filter:
                 blur(8px);
         }
+
 
         .modal-box {
             position: relative;
@@ -468,6 +422,7 @@
                 rgba(0,0,0,0.55);
         }
 
+
         .modal-decoration {
             text-align: center;
 
@@ -475,6 +430,7 @@
 
             margin-bottom: 8px;
         }
+
 
         .modal-box h2 {
             margin:
@@ -493,6 +449,7 @@
             color: #792895;
         }
 
+
         .modal-subtitle {
             text-align: center;
 
@@ -504,6 +461,7 @@
 
             font-size: 16px;
         }
+
 
         .close-button {
             position: absolute;
@@ -524,12 +482,13 @@
 
 
         /* ==============================
-           FORM
+           RSVP FORM
         ============================== */
 
         .field {
             margin-bottom: 20px;
         }
+
 
         .field label {
             display: block;
@@ -542,6 +501,7 @@
 
             line-height: 1.4;
         }
+
 
         .field input {
             width: 100%;
@@ -565,6 +525,7 @@
             outline: none;
         }
 
+
         .field input:focus {
             border-color:
                 #9141d0;
@@ -573,6 +534,7 @@
                 0 0 0 3px
                 rgba(145,65,208,0.12);
         }
+
 
         .radio-group {
             display: flex;
@@ -583,6 +545,7 @@
                 8px
                 0;
         }
+
 
         .radio-group label {
             display: flex;
@@ -597,6 +560,7 @@
 
             cursor: pointer;
         }
+
 
         .radio-group input {
             width: 23px;
@@ -631,6 +595,7 @@
 
             line-height: 1.5;
         }
+
 
         .summary-box strong {
             color: #792895;
@@ -671,6 +636,7 @@
             cursor: pointer;
         }
 
+
         .submit-button:disabled {
             opacity: 0.65;
 
@@ -702,6 +668,7 @@
             line-height: 1.5;
         }
 
+
         .error-message {
             display: none;
 
@@ -726,32 +693,95 @@
 
 
         /* ==============================
-           MOBILE OPTIMIZATION
+           MOBILE
         ============================== */
 
         @media(max-width:700px) {
 
-            .mobile-event-info {
-                display: block;
-
-                margin:
-                    18px
-                    12px;
-
-                padding:
-                    24px
-                    18px;
-            }
-
             .invitation-wrapper {
                 box-shadow: none;
             }
+
+
+            .resident-section {
+                margin-top: 20px;
+
+                padding:
+                    0
+                    10px
+                    40px;
+            }
+
+
+            .resident-card {
+                padding:
+                    22px
+                    12px;
+
+                border-radius: 18px;
+            }
+
+
+            .resident-card h2 {
+                font-size: 27px;
+            }
+
+
+            .resident-description {
+                font-size: 17px;
+
+                line-height: 1.5;
+            }
+
+
+            .resident-summary {
+                grid-template-columns: 1fr;
+
+                gap: 10px;
+            }
+
+
+            .resident-summary-box {
+                padding: 15px;
+            }
+
+
+            .resident-summary-value {
+                font-size: 30px;
+            }
+
+
+            .resident-summary-label {
+                font-size: 16px;
+            }
+
+
+            .resident-table {
+                min-width: 760px;
+            }
+
+
+            .resident-table th,
+            .resident-table td {
+                padding:
+                    14px
+                    12px;
+
+                font-size: 17px;
+            }
+
+
+            /*
+               On mobile the RSVP form
+               becomes almost full screen.
+            */
 
             .modal {
                 padding: 0;
 
                 align-items: stretch;
             }
+
 
             .modal-box {
                 max-width: none;
@@ -767,149 +797,119 @@
                 border: none;
 
                 padding:
-                    38px
+                    40px
                     20px
-                    45px;
+                    50px;
 
                 -webkit-overflow-scrolling: touch;
             }
 
+
             .close-button {
                 position: fixed;
 
-                top: 8px;
-
-                right: 15px;
+                top: 7px;
+                right: 14px;
 
                 z-index: 300;
 
-                font-size: 38px;
+                font-size: 40px;
             }
+
 
             .modal-decoration {
                 font-size: 34px;
             }
 
+
             .modal-box h2 {
-                font-size: 30px;
+                font-size: 31px;
+
+                line-height: 1.25;
             }
+
 
             .modal-subtitle {
-                font-size: 17px;
+                font-size: 18px;
 
                 line-height: 1.6;
+
+                margin-bottom: 30px;
             }
+
 
             .field {
-                margin-bottom: 23px;
+                margin-bottom: 24px;
             }
 
+
             .field label {
-                font-size: 18px;
+                font-size: 19px;
 
                 margin-bottom: 10px;
             }
 
+
             .field input {
-                min-height: 58px;
+                min-height: 60px;
 
                 padding:
-                    15px
+                    16px
                     16px;
 
-                font-size: 18px;
+                font-size: 19px;
 
                 border-radius: 13px;
             }
 
+
             .radio-group {
-                gap: 35px;
+                gap: 36px;
 
                 padding:
-                    10px
+                    12px
                     0;
             }
 
+
             .radio-group label {
-                font-size: 19px;
-            }
-
-            .radio-group input {
-                width: 26px;
-
-                height: 26px;
-            }
-
-            .summary-box {
-                padding: 18px;
-
-                font-size: 18px;
-            }
-
-            .summary-box strong {
-                font-size: 24px;
-            }
-
-            .submit-button {
-                min-height: 62px;
-
                 font-size: 20px;
             }
 
-            .resident-section {
-                margin-top: 20px;
 
-                padding:
-                    0
-                    12px
-                    40px;
+            .radio-group input {
+                width: 27px;
+
+                height: 27px;
             }
 
-            .resident-card {
-                padding:
-                    22px
-                    14px;
 
-                border-radius: 18px;
+            .summary-box {
+                padding: 19px;
+
+                font-size: 19px;
             }
 
-            .resident-card h2 {
-                font-size: 27px;
+
+            .summary-box strong {
+                font-size: 25px;
             }
 
-            .resident-description {
-                font-size: 16px;
 
-                line-height: 1.5;
+            .submit-button {
+                min-height: 64px;
+
+                font-size: 21px;
             }
 
-            .resident-summary {
-                grid-template-columns: 1fr;
 
-                gap: 10px;
+            .success-message {
+                font-size: 19px;
             }
 
-            .resident-summary-box {
-                padding: 15px;
-            }
 
-            .resident-summary-value {
-                font-size: 28px;
-            }
-
-            .resident-summary-label {
-                font-size: 15px;
-            }
-
-            .resident-table {
-                min-width: 760px;
-            }
-
-            .resident-table th,
-            .resident-table td {
-                padding: 13px 11px;
-
-                font-size: 16px;
+            .error-message {
+                font-size: 17px;
             }
 
         }
@@ -934,11 +934,24 @@
             class="invitation-image"
         >
 
+
+        <!--
+            This transparent button sits over
+            "Confirm Your Presence"
+            on the invitation artwork.
+        -->
+
         <button
             class="rsvp-hotspot"
             onclick="openRSVP()"
             aria-label="Confirm Your Presence"
         ></button>
+
+
+        <!--
+            Transparent music button
+            over invitation music icon.
+        -->
 
         <button
             class="music-hotspot"
@@ -947,38 +960,6 @@
         ></button>
 
     </main>
-
-
-    <!-- ==============================
-         MOBILE EVENT INFO
-    ============================== -->
-
-    <section class="mobile-event-info">
-
-        <h2>
-            🎉 Grand New Year Celebration 2027
-        </h2>
-
-        <p>
-            📅 31 December 2026
-        </p>
-
-        <p>
-            🕖 7:00 PM onwards
-        </p>
-
-        <p>
-            📍 H Block, JalVayu Towers
-        </p>
-
-        <button
-            class="mobile-rsvp-button"
-            onclick="openRSVP()"
-        >
-            Confirm Your Presence
-        </button>
-
-    </section>
 
 
     <!-- ==============================
@@ -993,13 +974,19 @@
                 🎊 Resident RSVP Status
             </h2>
 
+
             <div class="resident-description">
-                See who has confirmed for the
-                New Year Celebration.
+
+                See who has responded and who is
+                joining the New Year Celebration.
+
             </div>
 
 
+            <!-- Summary -->
+
             <div class="resident-summary">
+
 
                 <div class="resident-summary-box">
 
@@ -1048,14 +1035,14 @@
 
                 </div>
 
+
             </div>
 
 
             <div
                 class="resident-error"
                 id="residentError"
-            >
-            </div>
+            ></div>
 
 
             <div
@@ -1190,6 +1177,8 @@
             <form id="rsvpForm">
 
 
+                <!-- FAMILY HEAD -->
+
                 <div class="field">
 
                     <label for="guestName">
@@ -1206,6 +1195,8 @@
 
                 </div>
 
+
+                <!-- MOBILE -->
 
                 <div class="field">
 
@@ -1227,6 +1218,8 @@
                 </div>
 
 
+                <!-- HOUSE -->
+
                 <div class="field">
 
                     <label for="houseNumber">
@@ -1243,13 +1236,17 @@
                 </div>
 
 
+                <!-- ATTENDANCE -->
+
                 <div class="field">
 
                     <label>
                         Will your family attend?
                     </label>
 
+
                     <div class="radio-group">
+
 
                         <label>
 
@@ -1279,10 +1276,13 @@
 
                         </label>
 
+
                     </div>
 
                 </div>
 
+
+                <!-- TOTAL MEMBERS -->
 
                 <div class="field">
 
@@ -1304,11 +1304,15 @@
                 </div>
 
 
+                <!-- CHILDREN -->
+
                 <div class="field">
 
                     <label for="childrenUnder10">
+
                         Children Below 10 Years
                         (No Collection)
+
                     </label>
 
                     <input
@@ -1325,11 +1329,15 @@
                 </div>
 
 
+                <!-- SENIORS -->
+
                 <div class="field">
 
                     <label for="seniorMembers">
+
                         Senior Members / Parents
                         (No Collection)
+
                     </label>
 
                     <input
@@ -1346,6 +1354,8 @@
                 </div>
 
 
+                <!-- COLLECTION -->
+
                 <div class="summary-box">
 
                     Members applicable for collection:
@@ -1356,6 +1366,8 @@
 
                 </div>
 
+
+                <!-- SUBMIT -->
 
                 <button
                     type="submit"
@@ -1368,12 +1380,15 @@
             </form>
 
 
+            <!-- ERROR -->
+
             <div
                 class="error-message"
                 id="errorMessage"
-            >
-            </div>
+            ></div>
 
+
+            <!-- SUCCESS -->
 
             <div
                 class="success-message"
@@ -1388,8 +1403,8 @@
 
                 <br><br>
 
-                Your confirmation is now visible
-                in the resident list.
+                Your response is now visible
+                in the resident RSVP list.
 
             </div>
 
@@ -1398,7 +1413,9 @@
     </div>
 
 
-    <!-- SUPABASE -->
+    <!-- ==============================
+         SUPABASE
+    ============================== -->
 
     <script
         src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
@@ -1408,7 +1425,7 @@
     <script>
 
         /* ==============================
-           SUPABASE
+           SUPABASE CONNECTION
         ============================== */
 
         const SUPABASE_URL =
@@ -1502,13 +1519,17 @@
 
         music.volume = 0.30;
 
+
         let musicStarted = false;
 
 
         function startMusicOnce() {
 
+
             if (musicStarted) {
+
                 return;
+
             }
 
 
@@ -1516,20 +1537,25 @@
 
                 .then(function() {
 
+
                     musicStarted = true;
+
 
                     showMusicMessage(
                         "Music playing"
                     );
 
+
                 })
 
                 .catch(function(error) {
+
 
                     console.log(
                         "Audio waiting for user interaction",
                         error
                     );
+
 
                 });
 
@@ -1537,45 +1563,61 @@
 
 
         document.addEventListener(
+
             "pointerdown",
+
             startMusicOnce,
+
             {
                 once: true
             }
+
         );
 
 
         document.addEventListener(
+
             "keydown",
+
             startMusicOnce,
+
             {
                 once: true
             }
+
         );
 
 
         function toggleMusic(event) {
+
 
             event.stopPropagation();
 
 
             if (music.paused) {
 
+
                 music.play();
 
+
                 musicStarted = true;
+
 
                 showMusicMessage(
                     "Music playing"
                 );
 
+
             } else {
 
+
                 music.pause();
+
 
                 showMusicMessage(
                     "Music paused"
                 );
+
 
             }
 
@@ -1583,6 +1625,7 @@
 
 
         function showMusicMessage(message) {
+
 
             musicStatus.textContent =
                 message;
@@ -1594,26 +1637,33 @@
 
 
             setTimeout(
+
                 function() {
+
 
                     musicStatus.classList.remove(
                         "show"
                     );
 
+
                 },
+
                 1500
+
             );
 
         }
 
 
         /* ==============================
-           MODAL
+           OPEN / CLOSE RSVP
         ============================== */
 
         function openRSVP() {
 
+
             startMusicOnce();
+
 
             modal.style.display =
                 "flex";
@@ -1627,6 +1677,7 @@
 
         function closeRSVP() {
 
+
             modal.style.display =
                 "none";
 
@@ -1638,10 +1689,11 @@
 
 
         /* ==============================
-           ATTENDANCE
+           YES / NO LOGIC
         ============================== */
 
         function updateAttendance() {
+
 
             const attendance =
                 document.querySelector(
@@ -1650,13 +1702,16 @@
 
 
             if (!attendance) {
+
                 return;
+
             }
 
 
             if (
                 attendance.value === "No"
             ) {
+
 
                 totalGuests.value = 0;
 
@@ -1684,7 +1739,9 @@
                     "required"
                 );
 
+
             } else {
+
 
                 totalGuests.disabled = false;
 
@@ -1701,8 +1758,11 @@
 
 
                 if (
-                    Number(totalGuests.value) === 0
+                    Number(
+                        totalGuests.value
+                    ) === 0
                 ) {
+
 
                     totalGuests.value = 1;
 
@@ -1721,6 +1781,7 @@
         ============================== */
 
         function calculateCollectionMembers() {
+
 
             const total =
                 Number(
@@ -1744,6 +1805,7 @@
                 children + seniors >
                 total
             ) {
+
 
                 collectionMembers.textContent =
                     "Invalid";
@@ -1778,7 +1840,7 @@
 
 
         /* ==============================
-           SUBMIT RSVP
+           RSVP SUBMISSION
         ============================== */
 
         form.addEventListener(
@@ -1807,9 +1869,11 @@
 
                 if (!attendance) {
 
+
                     showFormError(
                         "Please select whether your family will attend."
                     );
+
 
                     return;
 
@@ -1851,9 +1915,11 @@
                     total
                 ) {
 
+
                     showFormError(
                         "Children below 10 and senior members together cannot be more than total family members attending."
                     );
+
 
                     return;
 
@@ -1861,6 +1927,7 @@
 
 
                 const rsvpData = {
+
 
                     family_head:
                         document
@@ -1870,6 +1937,7 @@
                         .value
                         .trim(),
 
+
                     mobile:
                         document
                         .getElementById(
@@ -1877,6 +1945,7 @@
                         )
                         .value
                         .trim(),
+
 
                     house_number:
                         document
@@ -1886,14 +1955,18 @@
                         .value
                         .trim(),
 
+
                     attendance:
                         attendance.value,
+
 
                     total_guests:
                         total,
 
+
                     children_under_10:
                         children,
+
 
                     senior_members:
                         seniors
@@ -1911,6 +1984,7 @@
 
                 try {
 
+
                     const {
                         error
                     } =
@@ -1926,6 +2000,7 @@
 
                     if (error) {
 
+
                         console.error(
                             "Supabase insert error:",
                             error
@@ -1938,6 +2013,7 @@
 
 
                         resetSubmitButton();
+
 
                         return;
 
@@ -1952,10 +2028,17 @@
                         "block";
 
 
+                    /*
+                       Immediately refresh the list
+                       so the resident can see
+                       their own entry.
+                    */
+
                     await loadResidentList();
 
 
                 } catch (error) {
+
 
                     console.error(
                         error
@@ -1978,6 +2061,7 @@
 
         function showFormError(message) {
 
+
             errorMessage.textContent =
                 message;
 
@@ -1990,6 +2074,7 @@
 
         function resetSubmitButton() {
 
+
             submitButton.disabled =
                 false;
 
@@ -2001,10 +2086,11 @@
 
 
         /* ==============================
-           RESIDENT LIST
+           LOAD RESIDENT LIST
         ============================== */
 
         async function loadResidentList() {
+
 
             const loading =
                 document.getElementById(
@@ -2060,6 +2146,7 @@
 
             if (error) {
 
+
                 console.error(
                     "Resident list error:",
                     error
@@ -2091,12 +2178,19 @@
         }
 
 
+        /* ==============================
+           RESIDENT SUMMARY
+        ============================== */
+
         function displayResidentSummary(data) {
+
 
             const attending =
                 data.filter(
+
                     row =>
                         row.attendance === "Yes"
+
                 );
 
 
@@ -2134,7 +2228,12 @@
         }
 
 
+        /* ==============================
+           RESIDENT TABLE
+        ============================== */
+
         function displayResidentTable(data) {
+
 
             const tbody =
                 document.getElementById(
@@ -2146,6 +2245,7 @@
 
 
             data.forEach(
+
                 function(row) {
 
 
@@ -2215,21 +2315,24 @@
                     );
 
                 }
+
             );
 
         }
 
 
         /* ==============================
-           SAFE TEXT OUTPUT
+           SAFE OUTPUT
         ============================== */
 
         function escapeHTML(value) {
+
 
             if (
                 value === null ||
                 value === undefined
             ) {
+
 
                 return "";
 
@@ -2267,7 +2370,7 @@
 
 
         /* ==============================
-           CLICK OUTSIDE MODAL
+           CLICK OUTSIDE POPUP
         ============================== */
 
         window.addEventListener(
@@ -2276,9 +2379,11 @@
 
             function(event) {
 
+
                 if (
                     event.target === modal
                 ) {
+
 
                     closeRSVP();
 
@@ -2290,12 +2395,14 @@
 
 
         /* ==============================
-           INITIAL LOAD
+           INITIAL PAGE LOAD
         ============================== */
 
         calculateCollectionMembers();
 
+
         loadResidentList();
+
 
     </script>
 
