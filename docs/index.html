@@ -2,7 +2,6 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
 
     <meta
@@ -19,14 +18,11 @@
             box-sizing: border-box;
         }
 
-
         html {
             scroll-behavior: smooth;
         }
 
-
         body {
-
             margin: 0;
             min-height: 100vh;
 
@@ -58,15 +54,7 @@
             overflow-x: hidden;
         }
 
-
-
-        /* ==================================
-           INVITATION IMAGE
-        ================================== */
-
-
         .invitation-wrapper {
-
             width: 100%;
             max-width: 941px;
 
@@ -79,28 +67,15 @@
             box-shadow:
                 0 30px 100px
                 rgba(0,0,0,0.50);
-
         }
-
 
         .invitation-image {
-
             width: 100%;
             height: auto;
-
             display: block;
-
         }
 
-
-
-        /* ==================================
-           RSVP CLICKABLE AREA
-        ================================== */
-
-
         .rsvp-hotspot {
-
             position: absolute;
 
             left: 28%;
@@ -110,24 +85,13 @@
             height: 5.5%;
 
             border: none;
-
             background: transparent;
 
             cursor: pointer;
-
             z-index: 20;
-
         }
 
-
-
-        /* ==================================
-           MUSIC CLICKABLE AREA
-        ================================== */
-
-
         .music-hotspot {
-
             position: absolute;
 
             right: 0.5%;
@@ -137,26 +101,15 @@
             height: 8%;
 
             border: none;
-
             border-radius: 50%;
 
             background: transparent;
 
             cursor: pointer;
-
             z-index: 20;
-
         }
 
-
-
-        /* ==================================
-           MUSIC STATUS
-        ================================== */
-
-
         .music-status {
-
             position: fixed;
 
             bottom: 18px;
@@ -185,29 +138,16 @@
                 opacity 0.3s;
 
             pointer-events: none;
-
         }
-
 
         .music-status.show {
-
             opacity: 1;
-
         }
 
-
-
-        /* ==================================
-           MODAL BACKGROUND
-        ================================== */
-
-
         .modal {
-
             display: none;
 
             position: fixed;
-
             inset: 0;
 
             z-index: 100;
@@ -215,7 +155,6 @@
             padding: 20px;
 
             align-items: center;
-
             justify-content: center;
 
             background:
@@ -225,18 +164,9 @@
                 blur(9px);
 
             line-height: normal;
-
         }
 
-
-
-        /* ==================================
-           RSVP FORM BOX
-        ================================== */
-
-
         .modal-box {
-
             position: relative;
 
             width: 100%;
@@ -268,25 +198,15 @@
             box-shadow:
                 0 30px 80px
                 rgba(0,0,0,0.55);
-
         }
-
-
 
         .modal-decoration {
-
             text-align: center;
-
             font-size: 42px;
-
             margin-bottom: 14px;
-
         }
 
-
-
         .modal-box h2 {
-
             margin:
                 0
                 0
@@ -301,13 +221,9 @@
             font-size: 36px;
 
             color: #792895;
-
         }
 
-
-
         .modal-subtitle {
-
             text-align: center;
 
             color: #76667c;
@@ -317,20 +233,15 @@
             line-height: 1.7;
 
             font-size: 17px;
-
         }
 
-
-
         .close-button {
-
             position: absolute;
 
             right: 20px;
             top: 14px;
 
             border: none;
-
             background: none;
 
             color: #663075;
@@ -338,25 +249,13 @@
             font-size: 34px;
 
             cursor: pointer;
-
         }
-
-
-
-        /* ==================================
-           FORM FIELDS
-        ================================== */
-
 
         .field {
-
             margin-bottom: 22px;
-
         }
 
-
         .field label {
-
             display: block;
 
             margin-bottom: 9px;
@@ -364,12 +263,9 @@
             font-size: 17px;
 
             font-weight: 700;
-
         }
 
-
         .field input {
-
             width: 100%;
 
             padding:
@@ -385,41 +281,26 @@
             font-size: 17px;
 
             outline: none;
-
         }
 
-
         .field input:focus {
-
             border-color:
                 #9141d0;
 
             box-shadow:
                 0 0 0 3px
                 rgba(145,65,208,0.10);
-
         }
 
-
-
-        /* ==================================
-           YES / NO
-        ================================== */
-
-
         .radio-group {
-
             display: flex;
 
             gap: 40px;
 
             padding-top: 8px;
-
         }
 
-
         .radio-group label {
-
             display: flex;
 
             align-items: center;
@@ -429,26 +310,42 @@
             font-size: 17px;
 
             font-weight: 500;
-
         }
-
 
         .radio-group input {
-
             width: 18px;
             height: 18px;
-
         }
 
+        .summary-box {
+            margin:
+                4px
+                0
+                22px;
 
+            padding: 16px;
 
-        /* ==================================
-           SUBMIT BUTTON
-        ================================== */
+            border-radius: 12px;
 
+            background:
+                #f8f1ff;
+
+            border:
+                1px solid
+                #e4d4f2;
+
+            color: #59346b;
+
+            font-size: 16px;
+
+            line-height: 1.6;
+        }
+
+        .summary-box strong {
+            color: #792895;
+        }
 
         .submit-button {
-
             width: 100%;
 
             padding: 17px;
@@ -478,27 +375,14 @@
             box-shadow:
                 0 10px 25px
                 rgba(100,40,170,0.28);
-
         }
-
 
         .submit-button:disabled {
-
             opacity: 0.65;
-
             cursor: not-allowed;
-
         }
 
-
-
-        /* ==================================
-           SUCCESS / ERROR
-        ================================== */
-
-
         .success-message {
-
             display: none;
 
             margin-top: 18px;
@@ -518,12 +402,9 @@
             font-size: 18px;
 
             font-weight: 700;
-
         }
 
-
         .error-message {
-
             display: none;
 
             margin-top: 18px;
@@ -543,28 +424,15 @@
             font-size: 15px;
 
             font-weight: 600;
-
         }
-
-
-
-        /* ==================================
-           MOBILE
-        ================================== */
-
 
         @media(max-width:600px) {
 
-
             .modal {
-
                 padding: 12px;
-
             }
 
-
             .modal-box {
-
                 padding:
                     35px
                     24px;
@@ -572,58 +440,35 @@
                 max-width: 95%;
 
                 border-radius: 24px;
-
             }
-
 
             .modal-decoration {
-
                 font-size: 35px;
-
             }
-
 
             .modal-box h2 {
-
                 font-size: 29px;
-
             }
-
 
             .modal-subtitle {
-
                 font-size: 15px;
-
             }
-
 
             .field label {
-
                 font-size: 16px;
-
             }
-
 
             .field input {
-
                 font-size: 16px;
-
             }
-
 
             .radio-group label {
-
                 font-size: 16px;
-
             }
-
 
             .submit-button {
-
                 font-size: 18px;
-
             }
-
         }
 
     </style>
@@ -634,14 +479,7 @@
 <body>
 
 
-
-    <!-- ==================================
-         INVITATION
-    ================================== -->
-
-
     <main class="invitation-wrapper">
-
 
         <img
             src="invitation.png"
@@ -649,15 +487,11 @@
             class="invitation-image"
         >
 
-
-
         <button
             class="rsvp-hotspot"
             onclick="openRSVP()"
             aria-label="Confirm Your Presence"
         ></button>
-
-
 
         <button
             class="music-hotspot"
@@ -665,14 +499,7 @@
             aria-label="Play or pause music"
         ></button>
 
-
     </main>
-
-
-
-    <!-- ==================================
-         MUSIC
-    ================================== -->
 
 
     <audio
@@ -689,21 +516,12 @@
     </audio>
 
 
-
     <div
         class="music-status"
         id="musicStatus"
     >
-
         Music playing
-
     </div>
-
-
-
-    <!-- ==================================
-         RSVP POPUP
-    ================================== -->
 
 
     <div
@@ -711,36 +529,24 @@
         id="rsvpModal"
     >
 
-
         <div class="modal-box">
-
-
 
             <button
                 class="close-button"
                 onclick="closeRSVP()"
             >
-
                 ×
-
             </button>
 
 
-
             <div class="modal-decoration">
-
                 ✨ 🎊 ✨
-
             </div>
 
 
-
             <h2>
-
                 Confirm Your Presence
-
             </h2>
-
 
 
             <div class="modal-subtitle">
@@ -762,180 +568,169 @@
             </div>
 
 
-
-            <!-- FORM -->
-
-
             <form id="rsvpForm">
-
 
 
                 <div class="field">
 
-
                     <label for="guestName">
-
                         Family Head Name
-
                     </label>
-
 
                     <input
                         type="text"
                         id="guestName"
-
                         placeholder="Enter family head name"
-
                         required
                     >
-
 
                 </div>
 
 
-
                 <div class="field">
 
-
                     <label for="mobile">
-
                         Mobile Number
-
                     </label>
-
 
                     <input
                         type="tel"
                         id="mobile"
-
                         pattern="[0-9]{10}"
-
                         maxlength="10"
-
                         placeholder="10-digit mobile number"
-
                         required
                     >
-
 
                 </div>
 
 
-
                 <div class="field">
 
-
                     <label for="houseNumber">
-
                         House Number
-
                     </label>
-
 
                     <input
                         type="text"
                         id="houseNumber"
-
                         placeholder="Enter house number"
-
                         required
                     >
-
 
                 </div>
 
 
-
                 <div class="field">
 
-
                     <label>
-
                         Will your family attend?
-
                     </label>
-
 
                     <div class="radio-group">
 
-
                         <label>
-
 
                             <input
                                 type="radio"
-
                                 name="attendance"
-
                                 value="Yes"
-
                                 onchange="updateAttendance()"
-
                                 required
                             >
 
-
                             Yes
 
-
                         </label>
-
 
 
                         <label>
 
-
                             <input
                                 type="radio"
-
                                 name="attendance"
-
                                 value="No"
-
                                 onchange="updateAttendance()"
                             >
 
-
                             No
-
 
                         </label>
 
-
                     </div>
 
-
                 </div>
-
 
 
                 <div class="field">
 
-
                     <label for="familyCount">
-
-                        Number of Family Members Attending
-
+                        Total Family Members Attending
                     </label>
-
 
                     <input
                         type="number"
-
                         id="familyCount"
-
                         min="1"
-
                         max="20"
-
                         value="1"
-
+                        onchange="calculateCollectionMembers()"
+                        oninput="calculateCollectionMembers()"
                         required
                     >
 
+                </div>
+
+
+                <div class="field">
+
+                    <label for="childrenUnder10">
+                        Children Below 10 Years
+                    </label>
+
+                    <input
+                        type="number"
+                        id="childrenUnder10"
+                        min="0"
+                        value="0"
+                        onchange="calculateCollectionMembers()"
+                        oninput="calculateCollectionMembers()"
+                        required
+                    >
 
                 </div>
 
+
+                <div class="field">
+
+                    <label for="seniorMembers">
+                        Senior Members / Parents
+                    </label>
+
+                    <input
+                        type="number"
+                        id="seniorMembers"
+                        min="0"
+                        value="0"
+                        onchange="calculateCollectionMembers()"
+                        oninput="calculateCollectionMembers()"
+                        required
+                    >
+
+                </div>
+
+
+                <div
+                    class="summary-box"
+                    id="collectionSummary"
+                >
+
+                    Members applicable for collection:
+                    <strong id="collectionMembers">
+                        1
+                    </strong>
+
+                </div>
 
 
                 <button
@@ -943,26 +738,19 @@
                     class="submit-button"
                     id="submitButton"
                 >
-
                     Confirm RSVP
-
                 </button>
 
-
             </form>
-
 
 
             <div
                 class="error-message"
                 id="errorMessage"
             >
-
                 Unable to save your RSVP.
                 Please try again.
-
             </div>
-
 
 
             <div
@@ -978,17 +766,9 @@
 
             </div>
 
-
         </div>
 
-
     </div>
-
-
-
-    <!-- ==================================
-         SUPABASE JAVASCRIPT LIBRARY
-    ================================== -->
 
 
     <script
@@ -996,13 +776,7 @@
     </script>
 
 
-
     <script>
-
-
-        /* ==================================
-           SUPABASE CONNECTION
-        ================================== */
 
 
         const SUPABASE_URL =
@@ -1015,18 +789,9 @@
 
         const supabaseClient =
             supabase.createClient(
-
                 SUPABASE_URL,
-
                 SUPABASE_KEY
-
             );
-
-
-
-        /* ==================================
-           PAGE ELEMENTS
-        ================================== */
 
 
         const music =
@@ -1050,6 +815,24 @@
         const familyCount =
             document.getElementById(
                 "familyCount"
+            );
+
+
+        const childrenUnder10 =
+            document.getElementById(
+                "childrenUnder10"
+            );
+
+
+        const seniorMembers =
+            document.getElementById(
+                "seniorMembers"
+            );
+
+
+        const collectionMembers =
+            document.getElementById(
+                "collectionMembers"
             );
 
 
@@ -1077,26 +860,16 @@
             );
 
 
-
-        /* ==================================
-           MUSIC
-        ================================== */
-
-
         music.volume = 0.30;
 
 
         let musicStarted = false;
 
 
-
         function startMusicOnce() {
 
-
             if (musicStarted) {
-
                 return;
-
             }
 
 
@@ -1104,113 +877,82 @@
 
                 .then(function() {
 
-
                     musicStarted = true;
-
 
                     showMusicMessage(
                         "Music playing"
                     );
 
-
                 })
 
                 .catch(function(error) {
-
 
                     console.log(
                         "Browser blocked audio:",
                         error
                     );
 
-
                 });
 
         }
 
 
-
         document.addEventListener(
-
             "pointerdown",
-
             startMusicOnce,
-
             {
                 once: true
             }
-
         );
-
 
 
         document.addEventListener(
-
             "keydown",
-
             startMusicOnce,
-
             {
                 once: true
             }
-
         );
-
 
 
         window.addEventListener(
-
             "scroll",
-
             startMusicOnce,
-
             {
                 once: true
             }
-
         );
 
 
-
         function toggleMusic(event) {
-
 
             event.stopPropagation();
 
 
             if (music.paused) {
 
-
                 music.play();
 
-
                 musicStarted = true;
-
 
                 showMusicMessage(
                     "Music playing"
                 );
 
-
             } else {
 
-
                 music.pause();
-
 
                 showMusicMessage(
                     "Music paused"
                 );
-
 
             }
 
         }
 
 
-
         function showMusicMessage(message) {
-
 
             musicStatus.textContent =
                 message;
@@ -1225,11 +967,9 @@
 
                 function() {
 
-
                     musicStatus.classList.remove(
                         "show"
                     );
-
 
                 },
 
@@ -1240,88 +980,88 @@
         }
 
 
-
-        /* ==================================
-           OPEN / CLOSE RSVP
-        ================================== */
-
-
         function openRSVP() {
 
-
             startMusicOnce();
-
 
             modal.style.display =
                 "flex";
 
-
         }
-
 
 
         function closeRSVP() {
 
-
             modal.style.display =
                 "none";
-
 
         }
 
 
-
-        /* ==================================
-           YES / NO ATTENDANCE
-        ================================== */
-
-
         function updateAttendance() {
-
 
             const attendance =
 
                 document.querySelector(
-
                     'input[name="attendance"]:checked'
-
                 );
 
 
-
             if (!attendance) {
-
                 return;
-
             }
-
 
 
             if (
                 attendance.value === "No"
             ) {
 
-
                 familyCount.value = 0;
 
+                childrenUnder10.value = 0;
 
-                familyCount.disabled =
-                    true;
+                seniorMembers.value = 0;
+
+
+                familyCount.disabled = true;
+
+                childrenUnder10.disabled = true;
+
+                seniorMembers.disabled = true;
 
 
                 familyCount.removeAttribute(
                     "required"
                 );
 
+                childrenUnder10.removeAttribute(
+                    "required"
+                );
+
+                seniorMembers.removeAttribute(
+                    "required"
+                );
 
             } else {
 
+                familyCount.disabled = false;
 
-                familyCount.disabled =
-                    false;
+                childrenUnder10.disabled = false;
+
+                seniorMembers.disabled = false;
 
 
                 familyCount.setAttribute(
+                    "required",
+                    "required"
+                );
+
+                childrenUnder10.setAttribute(
+                    "required",
+                    "required"
+                );
+
+                seniorMembers.setAttribute(
                     "required",
                     "required"
                 );
@@ -1333,21 +1073,65 @@
                     ) === 0
                 ) {
 
-
                     familyCount.value = 1;
-
 
                 }
 
             }
 
+
+            calculateCollectionMembers();
+
         }
 
 
+        function calculateCollectionMembers() {
 
-        /* ==================================
-           SAVE RSVP TO SUPABASE
-        ================================== */
+            const total =
+                Number(
+                    familyCount.value
+                ) || 0;
+
+
+            const children =
+                Number(
+                    childrenUnder10.value
+                ) || 0;
+
+
+            const seniors =
+                Number(
+                    seniorMembers.value
+                ) || 0;
+
+
+            const exemptMembers =
+                children + seniors;
+
+
+            if (
+                exemptMembers > total
+            ) {
+
+                collectionMembers.textContent =
+                    "Invalid";
+
+                return false;
+
+            }
+
+
+            const payableMembers =
+                total - exemptMembers;
+
+
+            collectionMembers.textContent =
+                payableMembers;
+
+
+            return true;
+
+        }
 
 
         form.addEventListener(
@@ -1368,23 +1152,71 @@
                     "none";
 
 
+                const attendance =
+
+                    document.querySelector(
+                        'input[name="attendance"]:checked'
+                    );
+
+
+                const totalMembers =
+
+                    attendance.value === "No"
+
+                    ? 0
+
+                    : Number(
+                        familyCount.value
+                    );
+
+
+                const children =
+
+                    attendance.value === "No"
+
+                    ? 0
+
+                    : Number(
+                        childrenUnder10.value
+                    );
+
+
+                const seniors =
+
+                    attendance.value === "No"
+
+                    ? 0
+
+                    : Number(
+                        seniorMembers.value
+                    );
+
+
+                if (
+                    children + seniors >
+                    totalMembers
+                ) {
+
+                    errorMessage.textContent =
+
+                        "Children below 10 and senior members together cannot be more than total family members attending.";
+
+
+                    errorMessage.style.display =
+                        "block";
+
+
+                    return;
+
+                }
+
+
                 submitButton.disabled =
                     true;
 
 
                 submitButton.textContent =
                     "Saving RSVP...";
-
-
-
-                const attendance =
-
-                    document.querySelector(
-
-                        'input[name="attendance"]:checked'
-
-                    );
-
 
 
                 const rsvpData = {
@@ -1418,35 +1250,32 @@
 
                     family_members:
 
-                        attendance.value === "No"
+                        totalMembers,
 
-                        ? 0
 
-                        : Number(
-                            familyCount.value
-                        )
+                    children_under_10:
+
+                        children,
+
+
+                    senior_members:
+
+                        seniors
 
                 };
 
 
-
                 console.log(
-
                     "Sending RSVP:",
-
                     rsvpData
-
                 );
-
 
 
                 try {
 
 
                     const {
-
                         error
-
                     } =
 
                     await supabaseClient
@@ -1460,16 +1289,12 @@
                         );
 
 
-
                     if (error) {
 
 
                         console.error(
-
                             "Supabase error:",
-
                             error
-
                         );
 
 
@@ -1495,12 +1320,6 @@
                     }
 
 
-
-                    /*
-                    SUCCESS
-                    */
-
-
                     form.style.display =
                         "none";
 
@@ -1513,13 +1332,6 @@
                         "block";
 
 
-                    console.log(
-
-                        "RSVP saved successfully."
-
-                    );
-
-
                 }
 
 
@@ -1527,11 +1339,8 @@
 
 
                     console.error(
-
                         "Unexpected error:",
-
                         error
-
                     );
 
 
@@ -1546,18 +1355,11 @@
                     submitButton.textContent =
                         "Confirm RSVP";
 
-
                 }
 
             }
 
         );
-
-
-
-        /* ==================================
-           CLICK OUTSIDE TO CLOSE
-        ================================== */
 
 
         window.addEventListener(
@@ -1571,7 +1373,6 @@
                     event.target === modal
                 ) {
 
-
                     closeRSVP();
 
                 }
@@ -1579,6 +1380,9 @@
             }
 
         );
+
+
+        calculateCollectionMembers();
 
 
     </script>
